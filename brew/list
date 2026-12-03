@@ -38,6 +38,7 @@ codex
 coreutils
 cryptography
 curl
+curl-impersonate
 dav1d
 dbus
 deno
@@ -85,7 +86,6 @@ highway
 htop
 huggingface-cli
 hyperfine
-icu4c@78
 icu4c@79
 imagemagick
 imessage-exporter
