@@ -60,6 +60,7 @@
 /opt/homebrew/bin/aclocal-1.20
 /opt/homebrew/bin/adaparse
 /opt/homebrew/bin/adig
+/opt/homebrew/bin/agy
 /opt/homebrew/bin/ahost
 /opt/homebrew/bin/alacritty
 /opt/homebrew/bin/ambiguous_words
@@ -108,6 +109,8 @@
 /opt/homebrew/bin/bsqlodbc
 /opt/homebrew/bin/btop
 /opt/homebrew/bin/bun
+/opt/homebrew/bin/bundle
+/opt/homebrew/bin/bundler
 /opt/homebrew/bin/bunx
 /opt/homebrew/bin/c++-16
 /opt/homebrew/bin/cairo-trace
@@ -276,6 +279,7 @@
 /opt/homebrew/bin/envsubst
 /opt/homebrew/bin/epmd
 /opt/homebrew/bin/eps2eps
+/opt/homebrew/bin/erb
 /opt/homebrew/bin/erl
 /opt/homebrew/bin/erlc
 /opt/homebrew/bin/escript
@@ -358,6 +362,7 @@
 /opt/homebrew/bin/gdirname
 /opt/homebrew/bin/gdu
 /opt/homebrew/bin/gecho
+/opt/homebrew/bin/gem
 /opt/homebrew/bin/gen-rc
 /opt/homebrew/bin/general_assembly.pl
 /opt/homebrew/bin/genv
@@ -564,6 +569,7 @@
 /opt/homebrew/bin/initdb-17
 /opt/homebrew/bin/innochecksum
 /opt/homebrew/bin/ipfs
+/opt/homebrew/bin/irb
 /opt/homebrew/bin/ismindex
 /opt/homebrew/bin/isql
 /opt/homebrew/bin/iusql
@@ -629,6 +635,8 @@
 /opt/homebrew/bin/metaflac
 /opt/homebrew/bin/mftraining
 /opt/homebrew/bin/minikube
+/opt/homebrew/bin/minitest
+/opt/homebrew/bin/mise
 /opt/homebrew/bin/missing_codec_desc
 /opt/homebrew/bin/mix
 /opt/homebrew/bin/mlx.distributed_config
@@ -644,6 +652,7 @@
 /opt/homebrew/bin/mpg123-id3dump
 /opt/homebrew/bin/mpg123-strip
 /opt/homebrew/bin/mpicalc
+/opt/homebrew/bin/mscore
 /opt/homebrew/bin/msgattrib
 /opt/homebrew/bin/msgcat
 /opt/homebrew/bin/msgcmp
@@ -872,17 +881,24 @@
 /opt/homebrew/bin/qt-faststart
 /opt/homebrew/bin/qtpaths
 /opt/homebrew/bin/qtpaths6
+/opt/homebrew/bin/racc
+/opt/homebrew/bin/rake
 /opt/homebrew/bin/raw2tiff
+/opt/homebrew/bin/rbs
 /opt/homebrew/bin/rclone
+/opt/homebrew/bin/rdbg
 /opt/homebrew/bin/rdjpgcom
+/opt/homebrew/bin/rdoc
 /opt/homebrew/bin/recode-sr-latin
 /opt/homebrew/bin/reindexdb-17
 /opt/homebrew/bin/rename
 /opt/homebrew/bin/rg
+/opt/homebrew/bin/ri
 /opt/homebrew/bin/rrsync
 /opt/homebrew/bin/rscreen
 /opt/homebrew/bin/rsync
 /opt/homebrew/bin/rsync-ssl
+/opt/homebrew/bin/ruby
 /opt/homebrew/bin/run_erl
 /opt/homebrew/bin/rust-gdb
 /opt/homebrew/bin/rust-gdbgui
@@ -926,12 +942,14 @@
 /opt/homebrew/bin/stream
 /opt/homebrew/bin/sutf
 /opt/homebrew/bin/sutf-benchmark
+/opt/homebrew/bin/syntax_suggest
 /opt/homebrew/bin/tac
 /opt/homebrew/bin/taglib-config
 /opt/homebrew/bin/target_dec_fate.sh
 /opt/homebrew/bin/tdspool
 /opt/homebrew/bin/telnet
 /opt/homebrew/bin/tesseract
+/opt/homebrew/bin/test-unit
 /opt/homebrew/bin/text2image
 /opt/homebrew/bin/thrift
 /opt/homebrew/bin/tiff2bw
@@ -964,6 +982,7 @@
 /opt/homebrew/bin/trietool-0.2
 /opt/homebrew/bin/trust
 /opt/homebrew/bin/tsql
+/opt/homebrew/bin/typeprof
 /opt/homebrew/bin/typer
 /opt/homebrew/bin/uncoded_frame
 /opt/homebrew/bin/unicharset_extractor
@@ -1094,7 +1113,6 @@
 /sbin/mount
 /sbin/mount_9p
 /sbin/mount_acfs
-/sbin/mount_afp
 /sbin/mount_apfs
 /sbin/mount_cd9660
 /sbin/mount_cddafs
@@ -1118,7 +1136,6 @@
 /sbin/newfs_msdos
 /sbin/newfs_udf
 /sbin/nfsd
-/sbin/nfsiod
 /sbin/nologin
 /sbin/pfctl
 /sbin/ping
@@ -1145,6 +1162,7 @@
 /usr/bin/DeRez
 /usr/bin/GetFileInfo
 /usr/bin/IOAccelMemory
+/usr/bin/IOMFBDiagnose
 /usr/bin/IOMFB_FDR_Loader
 /usr/bin/IOSDebug
 /usr/bin/ResMerger
@@ -1214,6 +1232,7 @@
 /usr/bin/brctl
 /usr/bin/bsdtar
 /usr/bin/bspatch
+/usr/bin/btmdiagnose
 /usr/bin/bundle
 /usr/bin/bundler
 /usr/bin/bunzip2
@@ -1289,6 +1308,7 @@
 /usr/bin/cupstestppd
 /usr/bin/curl
 /usr/bin/curl-config
+/usr/bin/curlinfo
 /usr/bin/cut
 /usr/bin/cvaffinity
 /usr/bin/cvcp
@@ -1360,6 +1380,7 @@
 /usr/bin/erb
 /usr/bin/errinfo
 /usr/bin/eslogger
+/usr/bin/estrace
 /usr/bin/ex
 /usr/bin/execsnoop
 /usr/bin/expand
@@ -1383,6 +1404,7 @@
 /usr/bin/fixproc
 /usr/bin/flex
 /usr/bin/flex++
+/usr/bin/fm
 /usr/bin/fmt
 /usr/bin/fold
 /usr/bin/fontrestore
@@ -1412,6 +1434,8 @@
 /usr/bin/gm4
 /usr/bin/gnumake
 /usr/bin/gperf
+/usr/bin/gpucapture
+/usr/bin/gpudebug
 /usr/bin/grep
 /usr/bin/groups
 /usr/bin/gunzip
@@ -1439,6 +1463,7 @@
 /usr/bin/htmltree
 /usr/bin/htmltree5.34
 /usr/bin/ibtool
+/usr/bin/ibv_ctl
 /usr/bin/ibv_devices
 /usr/bin/ibv_devinfo
 /usr/bin/ibv_uc_pingpong
@@ -1604,10 +1629,13 @@
 /usr/bin/mdfind
 /usr/bin/mdimport
 /usr/bin/mdls
+/usr/bin/mdschema
 /usr/bin/mdutil
 /usr/bin/memacct
+/usr/bin/meminfo
 /usr/bin/memory_pressure
 /usr/bin/mesg
+/usr/bin/metalperftrace
 /usr/bin/mg
 /usr/bin/mib2c
 /usr/bin/mib2c-update
@@ -1615,7 +1643,6 @@
 /usr/bin/mkbom
 /usr/bin/mkfifo
 /usr/bin/mktemp
-/usr/bin/mnthome
 /usr/bin/modelcatalogdump
 /usr/bin/modelmanagerdump
 /usr/bin/moose-outdated
@@ -1780,6 +1807,7 @@
 /usr/bin/rwbytype.d
 /usr/bin/rwsnoop
 /usr/bin/safaridriver
+/usr/bin/safarimcp
 /usr/bin/sample
 /usr/bin/sampleproc
 /usr/bin/sandbox-exec
@@ -1899,7 +1927,6 @@
 /usr/bin/test-yaml5.34
 /usr/bin/textutil
 /usr/bin/tftp
-/usr/bin/thermal
 /usr/bin/tic
 /usr/bin/tidy
 /usr/bin/tidy_changelog
@@ -1907,6 +1934,7 @@
 /usr/bin/tiff2icns
 /usr/bin/tiffutil
 /usr/bin/time
+/usr/bin/timeout
 /usr/bin/timer_analyser.d
 /usr/bin/timerfires
 /usr/bin/timesyncanalyse
@@ -2080,7 +2108,6 @@
 /usr/sbin/BlueTool
 /usr/sbin/BootCacheControl
 /usr/sbin/DevToolsSecurity
-/usr/sbin/DirectoryService
 /usr/sbin/KernelEventAgent
 /usr/sbin/PasswordService
 /usr/sbin/WirelessRadioManagerd
