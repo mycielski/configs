@@ -98,6 +98,8 @@ brew "lynx"
 brew "mas"
 # Run a Kubernetes cluster locally
 brew "minikube"
+# Polyglot runtime manager (asdf rust clone)
+brew "mise"
 # Deep clean and optimize your Mac
 brew "mole"
 # Remote terminal application
@@ -152,6 +154,8 @@ brew "rclone"
 brew "rename"
 # Utility that provides fast incremental file transfer
 brew "rsync"
+# Powerful, clean, object-oriented scripting language
+brew "ruby"
 # Safe, concurrent, practical language
 brew "rust"
 # Rich git commit graph in your terminal
@@ -200,6 +204,8 @@ cask "alacritty"
 cask "android-file-transfer"
 # Memory training application
 cask "anki"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # Multi-track audio editor and recorder
 cask "audacity"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
@@ -238,6 +244,8 @@ cask "microsoft-auto-update"
 cask "microsoft-teams"
 # VPN client
 cask "mullvad-vpn"
+# Open-source music notation software
+cask "musescore"
 # VPN client for secure internet access and private browsing
 cask "nordvpn"
 # Administration and development platform for PostgreSQL
@@ -258,6 +266,8 @@ cask "crmne/tap/spotifast", trusted: true
 cask "spotify"
 # Video game digital distribution service
 cask "steam"
+# Learn how to play the piano using falling notes
+cask "synthesia"
 # Messaging app with a focus on speed and security
 cask "telegram"
 # Tool to invert scroll direction for physical scroll wheels
