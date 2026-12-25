@@ -159,80 +159,70 @@ alias wget="wget -c --tries=0 --read-timeout=30 --waitretry=10"
 # upgrade all #
 ###############
 upgrade() {
-	# Locking mechanism to prevent parallel invocations of upgrade()
-	lock_dir="/tmp/system_upgrade.lock"
-	# $ mkdir is atomic :D
+	local lock_dir="/tmp/system_upgrade.lock"
 	if ! mkdir "$lock_dir" 2>/dev/null; then
-		echo "$0 !! Upgrade is already in progress. Exiting." >&2
+		echo "upgrade: lock exists; another run is active." >&2
 		return 1
 	fi
-	trap 'rmdir "$lock_dir"' 0 2 15
+	trap 'rmdir "$lock_dir" 2>/dev/null' EXIT INT TERM
 
 	local job_status=0
+	local dir=""
 
-	# upgrade packages
-	(
-		echo "$0 >> Updating brew repo" &&
-			brew update &&
-			echo "$0 >> Upgrading brew packages" &&
-			brew upgrade &&
-			echo "$0 >> Upgrading App Store packages" &&
-			mas upgrade &&
-			echo "$0 >> Removing dangling packages" &&
-			brew autoremove &&
-			echo "$0 >> Cleaning up" &&
-			brew cleanup &&
-			echo "$0 >> App updates finished!"
-	) || (echo "$0 !! Failed to upgrade packages" && job_status=$(($job_status + 1)))
+	echo "upgrade: brew update"
+	brew update || (( job_status |= 1 ))
 
-	# remove .DS_Store
-	(
-		local dsstore_status=0
-		for dir in "$HOME/Desktop" "$HOME/Documents" "$HOME/Downloads"; do
-			if [ -d "$dir" ]; then
-				cd "$dir" &&
-					echo "$0 >> Removing .DS_Store from $dir" &&
-					rmdsstore 2>/dev/null ||
-					(echo "$0 !! Failed to remove .DS_Store from $dir" &&
-						dsstore_status=1)
-			else
-				echo "$0 !! Skipping non-existent directory: $dir" >&2
-			fi
-		done
+	echo "upgrade: brew upgrade"
+	brew upgrade || (( job_status |= 2 ))
 
-		echo "$0 >> .DS_Store removal finished!"
-		job_status=$(($job_status + 2 * $dsstore_status))
-	)
+	if command -v mas >/dev/null 2>&1; then
+		echo "upgrade: mas upgrade"
+		mas upgrade || (( job_status |= 4 ))
+	fi
 
-	echo "$0 >> Updating tldr database"
-	tldr --update || job_status=$(($job_status + 10))
+	brew autoremove || (( job_status |= 8 ))
+	brew cleanup || (( job_status |= 16 ))
 
-	echo "$0 >> Emptying trash"
-	osascript -e '''tell application "Finder"
-		set trashItemCount to count of items in trash
-		if trashItemCount > 1 then
+	for dir in "$HOME/Desktop" "$HOME/Documents" "$HOME/Downloads"; do
+		if [[ -d "$dir" ]]; then
+			echo "upgrade: remove .DS_Store in $dir"
+			(
+				cd "$dir" && rmdsstore
+			) || (( job_status |= 32 ))
+		fi
+	done
+
+	echo "upgrade: tldr update"
+	tldr --update || (( job_status |= 64 ))
+
+	echo "upgrade: empty trash"
+	osascript -e 'tell application "Finder"
+		if (count of items in trash) > 0 then
 			empty trash
 		end if
-	end tell''' || job_status=$(($job_status + 20))
+	end tell' || (( job_status |= 128 ))
 
-	echo "$0 >> Pruning direnv"
-	direnv prune || job_status=$(($job_status + 40))
+	echo "upgrade: direnv prune"
+	direnv prune || (( job_status |= 256 ))
 
-	echo "$0 >> Backing up configs to git"
-	(sh "$HOME/Desktop/configs/refresh.sh" || job_status=$(($job_status + 4)))
+	if [[ -f "$HOME/Desktop/configs/refresh.sh" ]]; then
+		echo "upgrade: backup configs"
+		sh "$HOME/Desktop/configs/refresh.sh" || (( job_status |= 512 ))
+	fi
 
-	echo "$0 >> Updating lazy nvim"
-	nvim --headless "+Lazy! sync" +qa || job_status=$(($job_status + 100))
+	echo "upgrade: lazy nvim sync"
+	nvim --headless "+Lazy! sync" +qa || (( job_status |= 1024 ))
 
-	echo "$0 >> mole cleanup"
-	mo clean || job_status=$(($job_status + 200))
+	echo "upgrade: mole update, clean, optimize"
+	mo update || (( job_status |= 2048 ))
+	mo clean || (( job_status |= 4096 ))
+	mo optimize || (( job_status |= 8192 ))
 
-	echo "$0 >> mole optimize"
-	mo optimize || job_status=$(($job_status + 400))
+	trap - EXIT INT TERM
+	rmdir "$lock_dir" 2>/dev/null
 
-	echo "$0 >> All done!"
-
-	return $job_status
+	echo "upgrade: done (status=$job_status)"
+	return "$job_status"
 }
 
 ##################
