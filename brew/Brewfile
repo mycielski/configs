@@ -92,6 +92,8 @@ brew "kind"
 brew "kubernetes-cli"
 # Peer-to-peer hypermedia protocol
 brew "kubo"
+# Music engraving system
+brew "lilypond"
 # Text-based web browser
 brew "lynx"
 # Mac App Store command-line interface
@@ -120,6 +122,8 @@ brew "nmap"
 brew "node"
 # Create, run, and share large language models (LLMs)
 brew "ollama"
+# AI coding agent, built for the terminal
+brew "opencode"
 # Drop-in replacement for Terraform. Infrastructure as Code Tool
 brew "opentofu"
 # Tool for sending events from shell scripts & similar environments

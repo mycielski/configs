@@ -56,6 +56,7 @@
 /opt/homebrew/bin/aarch64-apple-darwin25-gcc-nm-16
 /opt/homebrew/bin/aarch64-apple-darwin25-gcc-ranlib-16
 /opt/homebrew/bin/aarch64-apple-darwin25-gfortran-16
+/opt/homebrew/bin/abc2ly
 /opt/homebrew/bin/aclocal
 /opt/homebrew/bin/aclocal-1.20
 /opt/homebrew/bin/adaparse
@@ -151,6 +152,7 @@
 /opt/homebrew/bin/composite
 /opt/homebrew/bin/conjure
 /opt/homebrew/bin/convert
+/opt/homebrew/bin/convert-ly
 /opt/homebrew/bin/convertfilestopdf
 /opt/homebrew/bin/convertfilestops
 /opt/homebrew/bin/convertformat
@@ -284,6 +286,7 @@
 /opt/homebrew/bin/erlc
 /opt/homebrew/bin/escript
 /opt/homebrew/bin/et
+/opt/homebrew/bin/etf2ly
 /opt/homebrew/bin/etserver
 /opt/homebrew/bin/etterminal
 /opt/homebrew/bin/event_rpcgen.py
@@ -515,6 +518,11 @@
 /opt/homebrew/bin/gtruncate
 /opt/homebrew/bin/gtsort
 /opt/homebrew/bin/gtty
+/opt/homebrew/bin/guild
+/opt/homebrew/bin/guile
+/opt/homebrew/bin/guile-config
+/opt/homebrew/bin/guile-snarf
+/opt/homebrew/bin/guile-tools
 /opt/homebrew/bin/guname
 /opt/homebrew/bin/gunexpand
 /opt/homebrew/bin/guniq
@@ -590,6 +598,10 @@
 /opt/homebrew/bin/libgcrypt-config
 /opt/homebrew/bin/libpng-config
 /opt/homebrew/bin/libpng16-config
+/opt/homebrew/bin/lilymidi
+/opt/homebrew/bin/lilypond
+/opt/homebrew/bin/lilypond-book
+/opt/homebrew/bin/lilypond-invoke-editor
 /opt/homebrew/bin/linkicc
 /opt/homebrew/bin/loudnorm.rb
 /opt/homebrew/bin/lprsetup.sh
@@ -634,6 +646,7 @@
 /opt/homebrew/bin/merge_unicharsets
 /opt/homebrew/bin/metaflac
 /opt/homebrew/bin/mftraining
+/opt/homebrew/bin/midi2ly
 /opt/homebrew/bin/minikube
 /opt/homebrew/bin/minitest
 /opt/homebrew/bin/mise
@@ -669,6 +682,7 @@
 /opt/homebrew/bin/msgunfmt
 /opt/homebrew/bin/msguniq
 /opt/homebrew/bin/murge
+/opt/homebrew/bin/musicxml2ly
 /opt/homebrew/bin/musikcube
 /opt/homebrew/bin/musikcubed
 /opt/homebrew/bin/my_print_defaults
@@ -731,6 +745,7 @@
 /opt/homebrew/bin/oid2name-17
 /opt/homebrew/bin/ollama
 /opt/homebrew/bin/onig-config
+/opt/homebrew/bin/opencode
 /opt/homebrew/bin/openmpt123
 /opt/homebrew/bin/openssl
 /opt/homebrew/bin/opj_compress

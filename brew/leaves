@@ -19,7 +19,6 @@ eza
 fd
 fzf
 gh
-ghostscript
 git-crypt
 git-graph
 gitui
@@ -35,6 +34,7 @@ img2pdf
 k9s
 kind
 kubo
+lilypond
 lynx
 mas
 minikube
@@ -49,6 +49,7 @@ neovim
 nginx
 nmap
 ollama
+opencode
 opentofu
 otel-cli
 oven-sh/bun/bun

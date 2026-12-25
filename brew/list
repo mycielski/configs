@@ -23,6 +23,7 @@ awscli
 azure-cli
 bash
 bat
+bdw-gc
 brotli
 btop
 bun
@@ -78,6 +79,7 @@ gnutls
 goose
 graphite2
 grpc
+guile
 harfbuzz
 hdrhistogram_c
 helm
@@ -155,6 +157,7 @@ libxdmcp
 libxext
 libxrender
 libyaml
+lilypond
 little-cms2
 llhttp
 llvm
@@ -194,6 +197,7 @@ numpy
 ollama
 oniguruma
 openblas
+opencode
 openjpeg
 openssl@3
 openssl@4
