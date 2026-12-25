@@ -117,6 +117,9 @@ export EZA_ICONS_AUTO=1
 export RCLONE_FAST_LIST=1
 export GIT_PAGER=cat
 export XZ_DEFAULTS="-9e" 
+export HOMEBREW_NO_AUTO_UPDATE=1
+export OMNIROUTE_BROWSER_POOL=on
+export OMNIROUTE_SERVER_HOST=127.0.0.1
 
 # export MANPATH="/usr/local/man:$MANPATH"
 
